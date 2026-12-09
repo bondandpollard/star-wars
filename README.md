@@ -4,11 +4,24 @@ A browser recreation of Ian Bond's original Acorn Electron game, dated **25 June
 
 **Dedicated to Alan and Pamela Bond**, who gave Ian an Acorn Electron for Christmas in 1983 and inspired a lifelong interest in programming.
 
-## Run the game
+## Play Online
 
-Open [`web/index.html`](web/index.html) in a modern browser and select **Start game**. No installation, server, external libraries or emulator is required.
+**[Play Star Wars — Original Restoration](https://bondandpollard.github.io/star-wars/web/)**
 
-When GitHub Pages has been enabled for the `main` branch at the repository root, the intended public URL is <https://bondandpollard.github.io/star-wars/web/>. Publication has not yet been verified.
+Select **Start game** to begin. The game runs directly in your browser on a desktop computer or mobile device, with keyboard or on-screen touch controls. No installation or emulator is required. Sound starts after user interaction and can be muted using the **Sound: On/Off** button.
+
+The online version uses GitHub Pages for this repository.
+
+## Run locally
+
+Clone the repository or download and extract the complete source archive using **Code → Download ZIP** on GitHub.
+
+```sh
+git clone https://github.com/bondandpollard/star-wars.git
+cd star-wars
+```
+
+Open `web/index.html` in a modern browser (on Windows, double-click the file in File Explorer) and select **Start game**. Keep the repository directory structure intact so that the shared touch-control script in `js/` can be loaded. No web server, external libraries or emulator is required. Node.js is needed only to run the automated regression tests, not to play the game.
 
 ## Controls
 
@@ -68,7 +81,7 @@ From the repository root, using Node.js:
 node --test test/test_star_wars.js test/test_touch_controls.js test/test_star_wars_audio.js
 ```
 
-v0.3 regression results: **30/30 passed** (20 game tests, 6 reusable touch-control tests and 4 audio tests). Audio event dispatch and scheduling are tested using a mock AudioContext; actual sound quality, volume and mobile audio behaviour require browser play testing. The suite checks the actual original sprite bytes, movement, target and sight bounds, corner reachability, hit rules, ten-enemy sequence, scripted stages, final interception and restart. Earlier Chromium smoke tests of an embedded copy confirmed launch into battle, pause/resume and mobile layout without runtime errors; direct local-file navigation was blocked in the test environment. Complete emulator comparison, desktop and physical mobile play testing are outstanding.
+v0.3 regression results: **30/30 passed** (20 game tests, 6 reusable touch-control tests and 4 audio tests), also confirmed on Windows by Ian Bond. Audio event dispatch and scheduling are tested using a mock AudioContext; actual sound quality, volume and mobile audio behaviour require browser play testing. The suite checks the actual original sprite bytes, movement, target and sight bounds, corner reachability, hit rules, ten-enemy sequence, scripted stages, final interception and restart. Earlier Chromium smoke tests of an embedded copy confirmed launch into battle, pause/resume and mobile layout without runtime errors; direct local-file navigation was blocked in the test environment. Desktop play testing received positive feedback from the original author. Complete mission play-through, full emulator comparison and physical mobile acceptance have not been separately recorded.
 
 ## Credits
 
