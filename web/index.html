@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Wars — BBC BASIC restoration</title>
+<link rel="stylesheet" href="star-wars.css">
+<script defer src="../js/touch-controls.js"></script>
+<script defer src="star-wars-engine.js"></script>
+<script defer src="star-wars-audio.js"></script>
+<script defer src="star-wars.js"></script>
+</head>
+<body>
+<main>
+<header><h1>STAR WARS</h1><p>BBC BASIC · Ian Bond · 25 June 1986</p></header>
+<div class="screen"><canvas id="game" width="160" height="256" aria-label="Original Star Wars cockpit and space view"></canvas></div>
+<div class="toolbar"><button id="start" type="button">Start game</button><button id="pause" type="button" disabled>Pause</button><button id="sound" type="button" aria-pressed="true">Sound: On</button><span id="status" role="status">Ready</span></div>
+<div class="touch" id="touch" aria-label="Touch game controls">
+<div class="pad">
+<button data-input="up left" aria-label="Up left">↖</button><button data-input="up" aria-label="Up">↑</button><button data-input="up right" aria-label="Up right">↗</button>
+<button data-input="left" aria-label="Left">←</button><span></span><button data-input="right" aria-label="Right">→</button>
+<button data-input="down left" aria-label="Down left">↙</button><button data-input="down" aria-label="Down">↓</button><button data-input="down right" aria-label="Down right">↘</button>
+</div><button class="fire" data-input="fire">FIRE</button></div>
+<p class="help">Original: Z / X (left / right), ] (down), / (up), Space (fire).<br>Also: arrow keys or touch controls. P pauses. Align the sight with the target, then fire.</p>
+<footer>Dedicated to Alan and Pamela Bond.<br><a href="https://github.com/bondandpollard/star-wars">Source code</a></footer>
+</main>
+</body></html>
