@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const E = require('../web/star-wars-engine.js');
+const E = require('../web/js/star-wars-engine.js');
 function advance(g,n,input={}) { for(let i=0;i<n;++i) E.tick(g,input); }
 function game(phase='battle') { const g=E.createGame(()=>0.5); E.start(g); g.phase=phase; g.alien=1; E.spawn(g,phase==='intercept'); return g; }
 test('all nine original VDU character definitions match the BASIC source',()=>{

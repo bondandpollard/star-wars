@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const {createAudio} = require('../web/star-wars-audio.js');
+const {createAudio} = require('../web/js/star-wars-audio.js');
 class MockContext {
     static instance;
     constructor(){ MockContext.instance=this;this.state='running';this.currentTime=0;this.sampleRate=100;this.destination={};this.sources=[]; }

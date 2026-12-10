@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { bindTouchControls } = require('../js/touch-controls.js');
+const { bindTouchControls } = require('../web/js/touch-controls.js');
 
 // Minimal DOM substitute for pointer input state; actual layout is tested in a browser.
 function makeButton(input) {
