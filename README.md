@@ -21,7 +21,7 @@ git clone https://github.com/bondandpollard/star-wars.git
 cd star-wars
 ```
 
-Open `web/index.html` in a modern browser (on Windows, double-click the file in File Explorer) and select **Start game**. Keep the repository directory structure intact so that the shared touch-control script in `js/` can be loaded. No web server, external libraries or emulator is required. Node.js is needed only to run the automated regression tests, not to play the game.
+Open `web/index.html` in a modern browser (on Windows, double-click the file in File Explorer) and select **Start game**. Keep the repository directory structure intact so that the stylesheet in `web/css/` and all JavaScript modules in `web/js/` can be loaded. No web server, external libraries or emulator is required. Node.js is needed only to run the automated regression tests, not to play the game.
 
 ## Controls
 
@@ -60,17 +60,17 @@ The enhanced game is a separate future development; no enhancements to combat, g
 ## Repository structure
 
 ```text
-BASIC/starwars_iab.bas        Original recovered source
-js/touch-controls.js         Shared pointer-input module from Asteroid
-web/index.html               Browser entry point
-web/star-wars.css            Responsive layout
-web/star-wars-engine.js      Game state, movement and mission sequencing
-web/star-wars-audio.js       Synthesised effects and mute handling
-web/star-wars.js             MODE 2 rendering and browser input
-test/test_star_wars.js       Game-engine and original sprite tests
-test/test_touch_controls.js  Shared touch-control tests
-test/test_star_wars_audio.js Audio scheduling and mute tests
-README.md                    Documentation
+BASIC/starwars_iab.bas            Original recovered source
+web/index.html                   Browser entry point
+web/css/star-wars.css            Responsive layout
+web/js/touch-controls.js         Reusable pointer-input module from Asteroid
+web/js/star-wars-engine.js       Game state, movement and mission sequencing
+web/js/star-wars-audio.js        Synthesised effects and mute handling
+web/js/star-wars.js              MODE 2 rendering and browser input
+tests/test_star_wars.js          Game-engine and original sprite tests
+tests/test_touch_controls.js     Shared touch-control tests
+tests/test_star_wars_audio.js    Audio scheduling and mute tests
+README.md                        Documentation
 ```
 
 ## Testing
@@ -78,7 +78,7 @@ README.md                    Documentation
 From the repository root, using Node.js:
 
 ```sh
-node --test test/test_star_wars.js test/test_touch_controls.js test/test_star_wars_audio.js
+node --test tests/test_star_wars.js tests/test_touch_controls.js tests/test_star_wars_audio.js
 ```
 
 v0.3 regression results: **30/30 passed** (20 game tests, 6 reusable touch-control tests and 4 audio tests), also confirmed on Windows by Ian Bond. Audio event dispatch and scheduling are tested using a mock AudioContext; actual sound quality, volume and mobile audio behaviour require browser play testing. The suite checks the actual original sprite bytes, movement, target and sight bounds, corner reachability, hit rules, ten-enemy sequence, scripted stages, final interception and restart. Earlier Chromium smoke tests of an embedded copy confirmed launch into battle, pause/resume and mobile layout without runtime errors; direct local-file navigation was blocked in the test environment. Desktop play testing received positive feedback from the original author. Complete mission play-through, full emulator comparison and physical mobile acceptance have not been separately recorded.
