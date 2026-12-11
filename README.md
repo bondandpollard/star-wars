@@ -4,6 +4,20 @@ A browser recreation of Ian Bond's original Acorn Electron game, dated **25 June
 
 **Dedicated to Alan and Pamela Bond**, who gave Ian an Acorn Electron for Christmas in 1983 and inspired a lifelong interest in programming.
 
+## Software recovery
+
+The original BBC BASIC program was recovered from audio
+cassette by converting the recording to WAV, converting
+the WAV file to UEF and extracting the BASIC source code
+using an emulator.
+
+The original recordings, UEF files and recovered source
+code are preserved in the
+[BBC BASIC archive](https://github.com/bondandpollard/bbc-basic).
+
+The recovery process is documented in
+[Acorn Software Recovery and Preservation](https://github.com/bondandpollard/bbc-basic/blob/HEAD/RECOVERY.md).
+
 ## Play Online
 
 **[Play Star Wars — Original Restoration](https://bondandpollard.github.io/star-wars/web/)**
