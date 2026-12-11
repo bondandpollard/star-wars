@@ -4,6 +4,20 @@ A browser recreation of Ian Bond's original Acorn Electron game, dated **25 June
 
 **Dedicated to Alan and Pamela Bond**, who gave Ian an Acorn Electron for Christmas in 1983 and inspired a lifelong interest in programming.
 
+## Licence
+
+Copyright (c) 1986 Ian Bond — original BBC BASIC game.
+Copyright (c) 2026 Bond & Pollard Ltd — modern browser implementation.
+
+Released under the MIT Licence. See [LICENSE](LICENSE) for details.
+
+The licence applies to the original software and its restoration,
+not to any third-party Star Wars intellectual property.
+
+## Credits
+
+Original game: Ian Bond (1986). Browser restoration: Ian Bond, with AI-assisted software development (2026). Independent, unofficial retro programming project; not an official Star Wars product. The project does not include third-party film artwork or audio.
+
 ## Software recovery
 
 The original BBC BASIC program was recovered from audio
@@ -97,6 +111,3 @@ node --test test/test_star_wars.js test/test_touch_controls.js test/test_star_wa
 
 v0.3 regression results: **30/30 passed** (20 game tests, 6 reusable touch-control tests and 4 audio tests), also confirmed on Windows by Ian Bond. Audio event dispatch and scheduling are tested using a mock AudioContext; actual sound quality, volume and mobile audio behaviour require browser play testing. The suite checks the actual original sprite bytes, movement, target and sight bounds, corner reachability, hit rules, ten-enemy sequence, scripted stages, final interception and restart. Earlier Chromium smoke tests of an embedded copy confirmed launch into battle, pause/resume and mobile layout without runtime errors; direct local-file navigation was blocked in the test environment. Desktop play testing received positive feedback from the original author. Complete mission play-through, full emulator comparison and physical mobile acceptance have not been separately recorded.
 
-## Credits
-
-Original game: Ian Bond (1986). Browser restoration: Ian Bond, with AI-assisted software development (2026). Independent, unofficial retro programming project; not an official Star Wars product. The project does not include third-party film artwork or audio.
